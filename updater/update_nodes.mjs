@@ -28,7 +28,9 @@ const newNodes = {
 	Duviri: {},
 	Void: {},
 	Höllvania: {},
-	"Dark Refractory": {}
+	"Dark Refractory": {},
+	FORNAX: {},
+	Perita: {}
 };
 
 // ExportRegions has incorrect node names for Höllvania
@@ -58,6 +60,9 @@ rawNodes.forEach(rawNode => {
 	let nodeName = rawNode.name;
 	const nodeId = rawNode.uniqueName;
 
+	if (planetName === "Eris Mortem") {
+		planetName = "Eris";
+	}
 	if (planetName === "Dark Refractory, Deimos") {
 		planetName = "Dark Refractory";
 
@@ -83,12 +88,17 @@ rawNodes.forEach(rawNode => {
 		console.log("New Node: " + JSON.stringify(rawNode));
 	}
 
+	let xp = existingNodes[planetName]?.[nodeId]?.xp;
+	if (planetName === "FORNAX" || planetName === "Perita") {
+		xp = 1000;
+	}
+
 	newNodes[planetName][nodeId] = {
 		name: nodeName,
 		type: rawNode.missionIndex,
 		faction: rawNode.factionIndex,
 		lvl: [rawNode.minEnemyLevel, rawNode.maxEnemyLevel],
-		xp: existingNodes[planetName]?.[nodeId]?.xp
+		xp
 	};
 });
 

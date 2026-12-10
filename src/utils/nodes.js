@@ -77,7 +77,12 @@ export const missionIndexMap = [
 	"Faceoff",
 	"Descendia",
 	"Perita Rebellion",
-	"Follie's Hunt"
+	"Follie's Hunt",
+	undefined,
+	"Racket",
+	"Convoy",
+	"Mayhem"
+
 ];
 
 export const factionIndexMap = [
@@ -91,6 +96,8 @@ export const factionIndexMap = [
 	"Murmur",
 	"Scaldra",
 	"Techrot",
+	"Sump Dazannah",
+	"Fornax Drowners",
 	"Duviri",
 	"Tenno"
 ];

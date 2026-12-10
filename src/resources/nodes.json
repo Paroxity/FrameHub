@@ -300,7 +300,7 @@
 		"SolNode239": {
 			"name": "Vesper Relay",
 			"type": 45,
-			"faction": 11,
+			"faction": 13,
 			"lvl": [
 				35,
 				45
@@ -2332,7 +2332,7 @@
 		"SolNode236": {
 			"name": "The Duviri Experience",
 			"type": 28,
-			"faction": 10,
+			"faction": 12,
 			"lvl": [
 				20,
 				20
@@ -2341,7 +2341,7 @@
 		"SolNode237": {
 			"name": "The Lone Story",
 			"type": 28,
-			"faction": 10,
+			"faction": 12,
 			"lvl": [
 				20,
 				20
@@ -2604,6 +2604,130 @@
 				165,
 				170
 			]
+		}
+	},
+	"FORNAX": {
+		"TauNode102": {
+			"name": "ASSASSINATION",
+			"type": 0,
+			"faction": 11,
+			"lvl": [
+				70,
+				75
+			],
+			"xp": 1000
+		},
+		"TauNode104": {
+			"name": "VOID CASCADE",
+			"type": 35,
+			"faction": 11,
+			"lvl": [
+				70,
+				75
+			],
+			"xp": 1000
+		},
+		"TauNode112": {
+			"name": "Mayhem",
+			"type": 49,
+			"faction": 11,
+			"lvl": [
+				70,
+				75
+			],
+			"xp": 1000
+		},
+		"TauNode124": {
+			"name": "SURVIVAL",
+			"type": 2,
+			"faction": 11,
+			"lvl": [
+				70,
+				75
+			],
+			"xp": 1000
+		},
+		"TauNode122": {
+			"name": "SPY",
+			"type": 7,
+			"faction": 11,
+			"lvl": [
+				70,
+				75
+			],
+			"xp": 1000
+		},
+		"TauNode120": {
+			"name": "Racket",
+			"type": 47,
+			"faction": 11,
+			"lvl": [
+				70,
+				75
+			],
+			"xp": 1000
+		}
+	},
+	"Perita": {
+		"TauNode151": {
+			"name": "Olivine",
+			"type": 1,
+			"faction": 10,
+			"lvl": [
+				70,
+				75
+			],
+			"xp": 1000
+		},
+		"TauNode152": {
+			"name": "Ooid",
+			"type": 2,
+			"faction": 10,
+			"lvl": [
+				70,
+				75
+			],
+			"xp": 1000
+		},
+		"TauNode153": {
+			"name": "Garnet",
+			"type": 0,
+			"faction": 10,
+			"lvl": [
+				70,
+				75
+			],
+			"xp": 1000
+		},
+		"TauNode154": {
+			"name": "Silica",
+			"type": 9,
+			"faction": 10,
+			"lvl": [
+				70,
+				75
+			],
+			"xp": 1000
+		},
+		"TauNode155": {
+			"name": "Coral ",
+			"type": 8,
+			"faction": 10,
+			"lvl": [
+				70,
+				75
+			],
+			"xp": 1000
+		},
+		"TauNode156": {
+			"name": "Basalt",
+			"type": 48,
+			"faction": 10,
+			"lvl": [
+				70,
+				75
+			],
+			"xp": 1000
 		}
 	}
 }
