@@ -88,11 +88,7 @@ rawNodes.forEach(rawNode => {
 		console.log("New Node: " + JSON.stringify(rawNode));
 	}
 
-	let xp = existingNodes[planetName]?.[nodeId]?.xp;
-	if (planetName === "FORNAX" || planetName === "Perita") {
-		xp = 1000;
-	}
-
+	const xp = existingNodes[planetName]?.[nodeId]?.xp;
 	newNodes[planetName][nodeId] = {
 		name: nodeName,
 		type: rawNode.missionIndex,
